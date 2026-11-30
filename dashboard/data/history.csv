@@ -1,0 +1,464 @@
+date,value,indicator
+2016-08-01,12040.1,Nonfarm employment
+2016-09-01,12065.6,Nonfarm employment
+2016-10-01,12062.1,Nonfarm employment
+2016-11-01,12075.3,Nonfarm employment
+2016-12-01,12091.3,Nonfarm employment
+2017-01-01,12129.4,Nonfarm employment
+2017-02-01,12141.9,Nonfarm employment
+2017-03-01,12183.7,Nonfarm employment
+2017-04-01,12192.1,Nonfarm employment
+2017-05-01,12215.4,Nonfarm employment
+2017-06-01,12241.3,Nonfarm employment
+2017-07-01,12229.2,Nonfarm employment
+2017-08-01,12245.7,Nonfarm employment
+2017-09-01,12253.0,Nonfarm employment
+2017-10-01,12292.7,Nonfarm employment
+2017-11-01,12311.9,Nonfarm employment
+2017-12-01,12340.5,Nonfarm employment
+2018-01-01,12355.5,Nonfarm employment
+2018-02-01,12393.2,Nonfarm employment
+2018-03-01,12437.8,Nonfarm employment
+2018-04-01,12448.8,Nonfarm employment
+2018-05-01,12486.8,Nonfarm employment
+2018-06-01,12525.1,Nonfarm employment
+2018-07-01,12546.0,Nonfarm employment
+2018-08-01,12579.2,Nonfarm employment
+2018-09-01,12591.8,Nonfarm employment
+2018-10-01,12612.8,Nonfarm employment
+2018-11-01,12631.6,Nonfarm employment
+2018-12-01,12657.5,Nonfarm employment
+2019-01-01,12681.0,Nonfarm employment
+2019-02-01,12714.6,Nonfarm employment
+2019-03-01,12726.4,Nonfarm employment
+2019-04-01,12753.9,Nonfarm employment
+2019-05-01,12784.9,Nonfarm employment
+2019-06-01,12810.2,Nonfarm employment
+2019-07-01,12833.9,Nonfarm employment
+2019-08-01,12861.8,Nonfarm employment
+2019-09-01,12877.4,Nonfarm employment
+2019-10-01,12880.1,Nonfarm employment
+2019-11-01,12915.5,Nonfarm employment
+2019-12-01,12919.7,Nonfarm employment
+2020-01-01,12940.9,Nonfarm employment
+2020-02-01,12958.1,Nonfarm employment
+2020-03-01,12905.4,Nonfarm employment
+2020-04-01,11512.4,Nonfarm employment
+2020-05-01,11754.1,Nonfarm employment
+2020-06-01,11988.4,Nonfarm employment
+2020-07-01,11991.8,Nonfarm employment
+2020-08-01,12102.0,Nonfarm employment
+2020-09-01,12175.2,Nonfarm employment
+2020-10-01,12263.9,Nonfarm employment
+2020-11-01,12310.5,Nonfarm employment
+2020-12-01,12360.5,Nonfarm employment
+2021-01-01,12404.0,Nonfarm employment
+2021-02-01,12362.9,Nonfarm employment
+2021-03-01,12490.4,Nonfarm employment
+2021-04-01,12540.5,Nonfarm employment
+2021-05-01,12597.7,Nonfarm employment
+2021-06-01,12667.1,Nonfarm employment
+2021-07-01,12783.3,Nonfarm employment
+2021-08-01,12809.6,Nonfarm employment
+2021-09-01,12867.1,Nonfarm employment
+2021-10-01,13010.8,Nonfarm employment
+2021-11-01,13064.6,Nonfarm employment
+2021-12-01,13137.1,Nonfarm employment
+2022-01-01,13136.1,Nonfarm employment
+2022-02-01,13231.0,Nonfarm employment
+2022-03-01,13269.1,Nonfarm employment
+2022-04-01,13360.0,Nonfarm employment
+2022-05-01,13397.5,Nonfarm employment
+2022-06-01,13425.3,Nonfarm employment
+2022-07-01,13546.9,Nonfarm employment
+2022-08-01,13593.7,Nonfarm employment
+2022-09-01,13644.5,Nonfarm employment
+2022-10-01,13672.6,Nonfarm employment
+2022-11-01,13699.6,Nonfarm employment
+2022-12-01,13720.7,Nonfarm employment
+2023-01-01,13795.1,Nonfarm employment
+2023-02-01,13817.8,Nonfarm employment
+2023-03-01,13852.4,Nonfarm employment
+2023-04-01,13859.0,Nonfarm employment
+2023-05-01,13886.4,Nonfarm employment
+2023-06-01,13947.3,Nonfarm employment
+2023-07-01,13921.2,Nonfarm employment
+2023-08-01,13952.1,Nonfarm employment
+2023-09-01,13986.5,Nonfarm employment
+2023-10-01,13991.4,Nonfarm employment
+2023-11-01,14002.4,Nonfarm employment
+2023-12-01,14024.1,Nonfarm employment
+2024-01-01,14049.9,Nonfarm employment
+2024-02-01,14069.6,Nonfarm employment
+2024-03-01,14088.9,Nonfarm employment
+2024-04-01,14098.2,Nonfarm employment
+2024-05-01,14126.5,Nonfarm employment
+2024-06-01,14153.1,Nonfarm employment
+2024-07-01,14114.4,Nonfarm employment
+2024-08-01,14185.3,Nonfarm employment
+2024-09-01,14204.6,Nonfarm employment
+2024-10-01,14220.8,Nonfarm employment
+2024-11-01,14240.6,Nonfarm employment
+2024-12-01,14259.4,Nonfarm employment
+2025-01-01,14267.3,Nonfarm employment
+2025-02-01,14280.8,Nonfarm employment
+2025-03-01,14286.3,Nonfarm employment
+2025-04-01,14311.9,Nonfarm employment
+2025-05-01,14321.2,Nonfarm employment
+2025-06-01,14291.7,Nonfarm employment
+2025-07-01,14302.4,Nonfarm employment
+2025-08-01,14309.9,Nonfarm employment
+2025-09-01,14307.0,Nonfarm employment
+2025-10-01,14297.2,Nonfarm employment
+2025-11-01,14306.5,Nonfarm employment
+2025-12-01,14339.4,Nonfarm employment
+2026-01-01,14363.1,Nonfarm employment
+2026-02-01,14356.7,Nonfarm employment
+2026-03-01,14394.0,Nonfarm employment
+2026-04-01,14401.4,Nonfarm employment
+2026-05-01,14426.2,Nonfarm employment
+2026-06-01,14466.4,Nonfarm employment
+2026-07-01,14463.7,Nonfarm employment
+2026-08-01,14469.3,Nonfarm employment
+2016-10-01,49.78,WTI crude oil
+2016-11-01,45.66,WTI crude oil
+2016-12-01,51.97,WTI crude oil
+2017-01-01,52.5,WTI crude oil
+2017-02-01,53.47,WTI crude oil
+2017-03-01,49.33,WTI crude oil
+2017-04-01,51.06,WTI crude oil
+2017-05-01,48.48,WTI crude oil
+2017-06-01,45.18,WTI crude oil
+2017-07-01,46.63,WTI crude oil
+2017-08-01,48.04,WTI crude oil
+2017-09-01,49.82,WTI crude oil
+2017-10-01,51.58,WTI crude oil
+2017-11-01,56.64,WTI crude oil
+2017-12-01,57.88,WTI crude oil
+2018-01-01,63.7,WTI crude oil
+2018-02-01,62.23,WTI crude oil
+2018-03-01,62.73,WTI crude oil
+2018-04-01,66.25,WTI crude oil
+2018-05-01,69.98,WTI crude oil
+2018-06-01,67.87,WTI crude oil
+2018-07-01,70.98,WTI crude oil
+2018-08-01,68.06,WTI crude oil
+2018-09-01,70.23,WTI crude oil
+2018-10-01,70.75,WTI crude oil
+2018-11-01,56.96,WTI crude oil
+2018-12-01,49.52,WTI crude oil
+2019-01-01,51.38,WTI crude oil
+2019-02-01,54.95,WTI crude oil
+2019-03-01,58.15,WTI crude oil
+2019-04-01,63.86,WTI crude oil
+2019-05-01,60.83,WTI crude oil
+2019-06-01,54.66,WTI crude oil
+2019-07-01,57.35,WTI crude oil
+2019-08-01,54.81,WTI crude oil
+2019-09-01,56.95,WTI crude oil
+2019-10-01,53.96,WTI crude oil
+2019-11-01,57.03,WTI crude oil
+2019-12-01,59.88,WTI crude oil
+2020-01-01,57.52,WTI crude oil
+2020-02-01,50.54,WTI crude oil
+2020-03-01,29.21,WTI crude oil
+2020-04-01,,WTI crude oil
+2020-05-01,28.56,WTI crude oil
+2020-06-01,38.31,WTI crude oil
+2020-07-01,40.71,WTI crude oil
+2020-08-01,42.34,WTI crude oil
+2020-09-01,39.63,WTI crude oil
+2020-10-01,39.4,WTI crude oil
+2020-11-01,40.94,WTI crude oil
+2020-12-01,47.02,WTI crude oil
+2021-01-01,52.0,WTI crude oil
+2021-02-01,59.04,WTI crude oil
+2021-03-01,62.33,WTI crude oil
+2021-04-01,61.72,WTI crude oil
+2021-05-01,65.17,WTI crude oil
+2021-06-01,71.38,WTI crude oil
+2021-07-01,72.49,WTI crude oil
+2021-08-01,67.73,WTI crude oil
+2021-09-01,71.65,WTI crude oil
+2021-10-01,81.48,WTI crude oil
+2021-11-01,79.15,WTI crude oil
+2021-12-01,71.71,WTI crude oil
+2022-01-01,83.22,WTI crude oil
+2022-02-01,91.64,WTI crude oil
+2022-03-01,108.5,WTI crude oil
+2022-04-01,101.78,WTI crude oil
+2022-05-01,109.55,WTI crude oil
+2022-06-01,,WTI crude oil
+2022-07-01,101.62,WTI crude oil
+2022-08-01,93.67,WTI crude oil
+2022-09-01,84.26,WTI crude oil
+2022-10-01,87.55,WTI crude oil
+2022-11-01,84.37,WTI crude oil
+2022-12-01,76.44,WTI crude oil
+2023-01-01,78.12,WTI crude oil
+2023-02-01,76.83,WTI crude oil
+2023-03-01,73.28,WTI crude oil
+2023-04-01,79.45,WTI crude oil
+2023-05-01,71.58,WTI crude oil
+2023-06-01,70.25,WTI crude oil
+2023-07-01,76.07,WTI crude oil
+2023-08-01,81.39,WTI crude oil
+2023-09-01,89.43,WTI crude oil
+2023-10-01,85.64,WTI crude oil
+2023-11-01,77.69,WTI crude oil
+2023-12-01,71.9,WTI crude oil
+2024-01-01,74.15,WTI crude oil
+2024-02-01,77.25,WTI crude oil
+2024-03-01,81.28,WTI crude oil
+2024-04-01,85.35,WTI crude oil
+2024-05-01,80.02,WTI crude oil
+2024-06-01,79.77,WTI crude oil
+2024-07-01,81.8,WTI crude oil
+2024-08-01,76.68,WTI crude oil
+2024-09-01,70.24,WTI crude oil
+2024-10-01,71.99,WTI crude oil
+2024-11-01,69.95,WTI crude oil
+2024-12-01,70.12,WTI crude oil
+2025-01-01,75.74,WTI crude oil
+2025-02-01,71.53,WTI crude oil
+2025-03-01,68.24,WTI crude oil
+2025-04-01,63.54,WTI crude oil
+2025-05-01,62.17,WTI crude oil
+2025-06-01,68.17,WTI crude oil
+2025-07-01,68.39,WTI crude oil
+2025-08-01,64.86,WTI crude oil
+2025-09-01,63.96,WTI crude oil
+2025-10-01,60.89,WTI crude oil
+2025-11-01,60.06,WTI crude oil
+2025-12-01,57.97,WTI crude oil
+2026-01-01,60.04,WTI crude oil
+2026-02-01,64.51,WTI crude oil
+2026-03-01,91.38,WTI crude oil
+2026-04-01,100.32,WTI crude oil
+2026-05-01,102.13,WTI crude oil
+2026-06-01,84.81,WTI crude oil
+2026-07-01,80.46,WTI crude oil
+2026-08-01,83.9,WTI crude oil
+2026-09-01,97.31,WTI crude oil
+1975-01-01,56.0,House Price Index
+1975-04-01,58.51,House Price Index
+1975-07-01,56.46,House Price Index
+1975-10-01,59.23,House Price Index
+1976-01-01,58.74,House Price Index
+1976-04-01,63.61,House Price Index
+1976-07-01,63.19,House Price Index
+1976-10-01,63.08,House Price Index
+1977-01-01,66.06,House Price Index
+1977-04-01,71.75,House Price Index
+1977-07-01,69.43,House Price Index
+1977-10-01,73.46,House Price Index
+1978-01-01,76.65,House Price Index
+1978-04-01,79.01,House Price Index
+1978-07-01,81.24,House Price Index
+1978-10-01,85.31,House Price Index
+1979-01-01,89.49,House Price Index
+1979-04-01,92.86,House Price Index
+1979-07-01,95.17,House Price Index
+1979-10-01,96.94,House Price Index
+1980-01-01,100.0,House Price Index
+1980-04-01,104.52,House Price Index
+1980-07-01,103.89,House Price Index
+1980-10-01,105.72,House Price Index
+1981-01-01,104.55,House Price Index
+1981-04-01,111.1,House Price Index
+1981-07-01,114.33,House Price Index
+1981-10-01,112.12,House Price Index
+1982-01-01,122.54,House Price Index
+1982-04-01,118.95,House Price Index
+1982-07-01,117.88,House Price Index
+1982-10-01,120.71,House Price Index
+1983-01-01,125.69,House Price Index
+1983-04-01,125.75,House Price Index
+1983-07-01,125.6,House Price Index
+1983-10-01,126.28,House Price Index
+1984-01-01,125.11,House Price Index
+1984-04-01,126.35,House Price Index
+1984-07-01,128.77,House Price Index
+1984-10-01,128.08,House Price Index
+1985-01-01,126.74,House Price Index
+1985-04-01,127.84,House Price Index
+1985-07-01,127.71,House Price Index
+1985-10-01,126.6,House Price Index
+1986-01-01,129.48,House Price Index
+1986-04-01,131.67,House Price Index
+1986-07-01,128.9,House Price Index
+1986-10-01,126.6,House Price Index
+1987-01-01,126.91,House Price Index
+1987-04-01,123.02,House Price Index
+1987-07-01,118.34,House Price Index
+1987-10-01,114.81,House Price Index
+1988-01-01,114.82,House Price Index
+1988-04-01,116.61,House Price Index
+1988-07-01,114.07,House Price Index
+1988-10-01,113.21,House Price Index
+1989-01-01,113.46,House Price Index
+1989-04-01,114.4,House Price Index
+1989-07-01,116.64,House Price Index
+1989-10-01,116.36,House Price Index
+1990-01-01,116.18,House Price Index
+1990-04-01,117.01,House Price Index
+1990-07-01,117.84,House Price Index
+1990-10-01,116.91,House Price Index
+1991-01-01,118.4,House Price Index
+1991-04-01,119.61,House Price Index
+1991-07-01,119.75,House Price Index
+1991-10-01,121.12,House Price Index
+1992-01-01,123.15,House Price Index
+1992-04-01,122.7,House Price Index
+1992-07-01,124.77,House Price Index
+1992-10-01,125.29,House Price Index
+1993-01-01,125.65,House Price Index
+1993-04-01,126.79,House Price Index
+1993-07-01,128.27,House Price Index
+1993-10-01,129.48,House Price Index
+1994-01-01,130.11,House Price Index
+1994-04-01,130.3,House Price Index
+1994-07-01,130.41,House Price Index
+1994-10-01,129.77,House Price Index
+1995-01-01,129.71,House Price Index
+1995-04-01,131.93,House Price Index
+1995-07-01,133.52,House Price Index
+1995-10-01,134.38,House Price Index
+1996-01-01,135.74,House Price Index
+1996-04-01,135.47,House Price Index
+1996-07-01,135.8,House Price Index
+1996-10-01,136.28,House Price Index
+1997-01-01,136.9,House Price Index
+1997-04-01,137.92,House Price Index
+1997-07-01,139.26,House Price Index
+1997-10-01,140.9,House Price Index
+1998-01-01,143.16,House Price Index
+1998-04-01,144.17,House Price Index
+1998-07-01,146.48,House Price Index
+1998-10-01,148.07,House Price Index
+1999-01-01,149.46,House Price Index
+1999-04-01,152.35,House Price Index
+1999-07-01,154.86,House Price Index
+1999-10-01,156.68,House Price Index
+2000-01-01,159.0,House Price Index
+2000-04-01,161.65,House Price Index
+2000-07-01,164.1,House Price Index
+2000-10-01,165.99,House Price Index
+2001-01-01,170.7,House Price Index
+2001-04-01,172.93,House Price Index
+2001-07-01,174.23,House Price Index
+2001-10-01,176.18,House Price Index
+2002-01-01,176.69,House Price Index
+2002-04-01,178.18,House Price Index
+2002-07-01,180.96,House Price Index
+2002-10-01,182.87,House Price Index
+2003-01-01,183.74,House Price Index
+2003-04-01,184.91,House Price Index
+2003-07-01,185.51,House Price Index
+2003-10-01,186.64,House Price Index
+2004-01-01,187.52,House Price Index
+2004-04-01,189.42,House Price Index
+2004-07-01,190.97,House Price Index
+2004-10-01,193.16,House Price Index
+2005-01-01,194.17,House Price Index
+2005-04-01,197.34,House Price Index
+2005-07-01,200.5,House Price Index
+2005-10-01,202.86,House Price Index
+2006-01-01,205.19,House Price Index
+2006-04-01,208.51,House Price Index
+2006-07-01,211.58,House Price Index
+2006-10-01,214.49,House Price Index
+2007-01-01,217.22,House Price Index
+2007-04-01,220.89,House Price Index
+2007-07-01,221.65,House Price Index
+2007-10-01,223.35,House Price Index
+2008-01-01,224.54,House Price Index
+2008-04-01,225.15,House Price Index
+2008-07-01,224.46,House Price Index
+2008-10-01,224.83,House Price Index
+2009-01-01,227.47,House Price Index
+2009-04-01,226.02,House Price Index
+2009-07-01,223.79,House Price Index
+2009-10-01,223.18,House Price Index
+2010-01-01,221.83,House Price Index
+2010-04-01,222.01,House Price Index
+2010-07-01,223.39,House Price Index
+2010-10-01,222.34,House Price Index
+2011-01-01,219.1,House Price Index
+2011-04-01,218.03,House Price Index
+2011-07-01,219.87,House Price Index
+2011-10-01,220.07,House Price Index
+2012-01-01,219.93,House Price Index
+2012-04-01,221.47,House Price Index
+2012-07-01,223.42,House Price Index
+2012-10-01,225.06,House Price Index
+2013-01-01,226.69,House Price Index
+2013-04-01,230.82,House Price Index
+2013-07-01,234.54,House Price Index
+2013-10-01,237.35,House Price Index
+2014-01-01,241.28,House Price Index
+2014-04-01,247.4,House Price Index
+2014-07-01,251.86,House Price Index
+2014-10-01,254.91,House Price Index
+2015-01-01,258.62,House Price Index
+2015-04-01,265.07,House Price Index
+2015-07-01,270.66,House Price Index
+2015-10-01,272.95,House Price Index
+2016-01-01,276.88,House Price Index
+2016-04-01,283.95,House Price Index
+2016-07-01,289.75,House Price Index
+2016-10-01,292.66,House Price Index
+2017-01-01,296.5,House Price Index
+2017-04-01,305.29,House Price Index
+2017-07-01,309.7,House Price Index
+2017-10-01,312.42,House Price Index
+2018-01-01,316.67,House Price Index
+2018-04-01,323.56,House Price Index
+2018-07-01,327.8,House Price Index
+2018-10-01,328.73,House Price Index
+2019-01-01,332.72,House Price Index
+2019-04-01,338.57,House Price Index
+2019-07-01,342.54,House Price Index
+2019-10-01,345.1,House Price Index
+2020-01-01,348.83,House Price Index
+2020-04-01,351.49,House Price Index
+2020-07-01,356.88,House Price Index
+2020-10-01,364.94,House Price Index
+2021-01-01,373.68,House Price Index
+2021-04-01,395.48,House Price Index
+2021-07-01,420.49,House Price Index
+2021-10-01,437.76,House Price Index
+2022-01-01,458.0,House Price Index
+2022-04-01,489.05,House Price Index
+2022-07-01,500.09,House Price Index
+2022-10-01,493.42,House Price Index
+2023-01-01,495.13,House Price Index
+2023-04-01,500.27,House Price Index
+2023-07-01,505.73,House Price Index
+2023-10-01,501.96,House Price Index
+2024-01-01,508.31,House Price Index
+2024-04-01,514.61,House Price Index
+2024-07-01,516.46,House Price Index
+2024-10-01,519.59,House Price Index
+2025-01-01,520.72,House Price Index
+2025-04-01,523.1,House Price Index
+2025-07-01,525.06,House Price Index
+2025-10-01,526.13,House Price Index
+2026-01-01,528.51,House Price Index
+2026-04-01,531.31,House Price Index
+2009-01-01,-3.9943107316360527,Real personal income growth
+2010-01-01,3.4712388804351457,Real personal income growth
+2011-01-01,7.499089399240821,Real personal income growth
+2012-01-01,3.598257077112166,Real personal income growth
+2013-01-01,0.9227650600703186,Real personal income growth
+2014-01-01,5.344590119592363,Real personal income growth
+2015-01-01,1.8760829132516756,Real personal income growth
+2016-01-01,-1.1163254539895084,Real personal income growth
+2017-01-01,6.046570341609292,Real personal income growth
+2018-01-01,4.44150875574405,Real personal income growth
+2019-01-01,2.775857031322415,Real personal income growth
+2020-01-01,2.951562945964503,Real personal income growth
+2021-01-01,7.331062338155259,Real personal income growth
+2022-01-01,1.854961943660616,Real personal income growth
+2023-01-01,4.311946438692482,Real personal income growth
+2024-01-01,2.7335983142458886,Real personal income growth
